@@ -1,0 +1,10 @@
+.listsuspen-form{
+    border-radius: 0.8rem;
+    background-color: transparent;
+    border: 0.1rem solid #4A4949;
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 120%;
+    color: white;
+    padding: 0.8rem 1.6rem;
+}

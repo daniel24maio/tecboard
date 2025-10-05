@@ -1,0 +1,45 @@
+.card-event {
+    background-color: #212121;
+    display: flex;
+    flex-direction: column;
+    width: 28.2rem;
+    color: white;
+}
+
+.card-event p,
+.card-event h4 {
+    margin: 0;
+}
+
+.card-event .card-body {
+    padding: 2.4rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+}
+
+.card-event .tag {
+    background-color: #4A4949;
+    border-radius: 0.4rem;
+    padding: 0.8rem;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 120%;
+    letter-spacing: 10%;
+    text-transform: uppercase;
+}
+
+.card-event .date {
+    font-weight: 400;
+    font-size: 1.3rem;
+    line-height: 120%;
+}
+
+.card-event .title {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 125%;
+}

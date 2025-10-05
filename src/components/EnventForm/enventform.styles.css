@@ -1,0 +1,19 @@
+.form-evento {
+  background: #212121;
+  padding: 3.2rem 2.8rem;
+  border-radius: 1.6rem;
+  width: 38.4rem;
+  max-width: 90%;
+  margin: 6.4rem auto;
+}
+
+.fields-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.actions {
+  margin-top: 3.2rem;
+  text-align: center;
+}
